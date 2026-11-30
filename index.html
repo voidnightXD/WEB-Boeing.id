@@ -9,13 +9,13 @@
             }
 
             nav {
-                display: flex;
+                display: flex ;
                 justify-content: space-between;
                 align-items: center;
-                background-color: rgb(39, 77, 227);
-                padding: 20px, 40px;
+                background-color: #0039A6;
+                padding: 5px 15px;
             }
-            
+             
             nav ul {
                 display: flex;
                 gap: 30px;
@@ -30,6 +30,55 @@
                 color: aliceblue;
                 cursor: pointer;
             }
+
+            .hero {
+                height: 550px;
+
+                background-image: url(boeing777x.jpg);
+                background-size: cover;
+                background-position: left;
+
+                display: flex;
+                align-items: base;
+
+                padding-left: 4%;
+                box-sizing: border-box;                
+                color: aliceblue;
+                text-align: left;
+            }
+            
+            .hero-content {
+                max-width: 600px;
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+                margin-top: 2%;
+            }
+
+            .hero h1 {
+                font-size: 70px;
+                margin: 0;
+            }
+
+            .hero p {
+                font-size: 20px;
+                margin: 0;
+            }
+
+            .hero-button {
+                font-size: 25px;
+                margin-top: 280px;
+                background-color: #0039A6;
+                color: aliceblue;
+
+                padding: 15px 30px;
+                text-decoration: none;
+                border-radius: 10px;
+                
+                font-weight: bold;
+            }
+
+
         </style>
     </head>
 
@@ -37,13 +86,19 @@
         <header>
             <nav>
                 <h1>Boeing Indonesia</h1>
-
                 <ul>
                     <li>Beranda</li>
-                    <li>Seri</li>
+                    <li>Seri pesawat</li>
                     <li>Tentang</li>
                 </ul>
             </nav>
+                <section class="hero">
+                    <div class="hero-content"> 
+                        <h1>Temukan Boeing</h1>
+                        <p>Menghubungkan seluruh dunia melalui inovasi</p>
+                        <a href="#" class="hero-button">Jelajahi pesawat</a>
+                    </div>
+                </section>
         </header>
     </body>
 </html>
