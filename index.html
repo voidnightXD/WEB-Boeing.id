@@ -7,7 +7,7 @@
                 margin: 0;
                 font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
             }
-
+            
             nav {
                 display: flex ;
                 justify-content: space-between;
@@ -15,32 +15,34 @@
                 background-color: #0039A6;
                 padding: 5px 15px;
             }
-             
+            
             nav ul {
                 display: flex;
                 gap: 30px;
                 list-style: none;
             }
-
+            
             nav h1 {
                 color: aliceblue;
             }
-
+            
             nav li {
                 color: aliceblue;
                 cursor: pointer;
             }
-
+            
             .hero {
                 height: 550px;
-
+                
                 background-image: url(boeing777x.jpg);
                 background-size: cover;
-                background-position: left;
-
+                background-position: center;
+                background-repeat: no-repeat;
+                
+                position: relative;
                 display: flex;
-                align-items: base;
-
+                align-items: flex-end;
+                
                 padding-left: 4%;
                 box-sizing: border-box;                
                 color: aliceblue;
@@ -48,48 +50,54 @@
             }
             
             .hero-content {
-                max-width: 600px;
+                padding: 15px;
+                width: 450px;
+                border-top-left-radius: 5%;
+                border-top-right-radius: 5%;
+                padding-bottom: 120px;
+
                 display: flex;
                 flex-direction: column;
                 align-items: flex-start;
-                margin-top: 2%;
+                gap: 2px;
             }
-
+            
             .hero h1 {
                 font-size: 70px;
                 margin: 0;
             }
-
+            
             .hero p {
-                font-size: 20px;
-                margin: 0;
+                font-size: 15px;
+                margin: 2%;
             }
-
+            
             .hero-button {
                 font-size: 25px;
-                margin-top: 280px;
+                margin-top: 70px;
                 background-color: #0039A6;
                 color: aliceblue;
-
+                
                 padding: 15px 30px;
                 text-decoration: none;
                 border-radius: 10px;
                 
                 font-weight: bold;
             }
-
+            
             .model-card {
+                transition: 0.3s;
                 background-color: white;
                 width: 350x;
                 padding:20px;
                 border-radius: 20px;
             }
-
+            
             .model-card img {
                 width: 100%;
                 border-radius: 8px;
             }
-
+            
             .model-card a {
                 display: inline-block;
                 background-color: #0039A6;
@@ -98,15 +106,34 @@
                 text-decoration: none;
                 border-radius: 10px;
             }
+            
+            .model-card:hover {
+                transform: translateY(10px);
+                box-shadow: 0 8px 20px rgba(0, 0, 0, 0.624);
+                color: #0039A6;
+            }
+            
+            .model-container {
+                display: grid;
+                gap: 25px;
+                grid-template-columns: repeat(3, 1fr);
+                justify-content: center;
+            }
+            
+            @media (max-width: 768px) {
+                .model-container {
+                    grid-template-columns: 1fr;
+                }
+            }
+            </style>
 
-        </style>
     </head>
-
+    
     <body>
         <header>
             <nav>
                 <h1>Boeing Indonesia</h1>
-                    <ul>
+                <ul>
                         <li>Beranda</li>
                         <li>Seri pesawat</li>
                         <li>Tentang</li>
@@ -119,16 +146,26 @@
                         <a href="#" class="hero-button">Jelajahi pesawat</a>
                     </div>
                 </section>
-                
+                    <h1>Produk Unggulan</h1>         
                 <section class="models">
-                    <h1>Seri Pesawat Boeing</h1>
                     <div class="model-container">
                         <div class="model-card">
-                            <img src="boeing777-300er.jpeg" alt="Boeing 777-300ER">
-                                <h2>Boeing 777-300ER</h2>
+                            <img src="777.jpeg" alt="Boeing 777-300ER">
+                                <h2>Boeing 777 Series</h2>
                                     <p>Pesawat berbadan lebar yang andal</p>
                                         <a href="#">Lihat Detail</a>
-                        </div>
+                    </div>
+                        <div class="model-card">
+                            <img src="737max.jpeg" alt="Boeing 737 Max 8">
+                                <h2>Boeing 737 Series</h2>
+                                    <p>Pesawat lorong tunggal yang sangat lincah</p>
+                                        <a href="#">Lihat Detail</a>
+                    </div>
+                        <div class="model-card">
+                            <img src="787.jpeg" alt="Boeing 787-9">
+                                <h2>Boeing 787 Dreamliner Series</h2>
+                                    <p>Pesawat dengan teknologi paling mutahir</p>
+                                        <a href="#">Lihat Detail</a>
                     </div>
                 </section>
         </header>
