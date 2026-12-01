@@ -110,7 +110,7 @@
             .model-card:hover {
                 transform: translateY(10px);
                 box-shadow: 0 8px 20px rgba(0, 0, 0, 0.624);
-                color: #0039A6;
+                color: #0D7CB1;
             }
             
             .model-container {
@@ -120,6 +120,57 @@
                 justify-content: center;
             }
             
+            .models {
+                padding: 20px 1%;
+                background-color: #e7e7e7c8;
+            }
+
+            .models h1 {
+                margin-top: 0;
+                margin-bottom: 30px;
+                font-size: 30px;
+                padding: 15px;
+                color: #0039A6;
+            }
+
+            footer {
+                background-color: #0039A6;
+                color: aliceblue;
+                padding: 20px 5% 15px;
+            }
+
+            .footer-info {
+                max-width: 400px;
+            }
+
+            .footer-content {
+                display: flex;
+                justify-content: space-between;
+                align-items: flex-start;
+                gap: 20px;
+                padding-top: 25px;
+                }
+            
+            .footer-content h2 {
+                margin-bottom: 10px;
+            }
+
+            .footer-content p {
+                margin: 0;
+            }
+
+            .footer-contact h3 {
+                margin-top: 0;
+            }
+
+            .footer-bottom {
+                text-align: center;
+                margin-top: 30px;
+                border-top: 1px solid rgba(255, 255, 255, 0.3);
+                padding-top: 15px;
+                font-size: 14px;
+            }
+
             @media (max-width: 768px) {
                 .model-container {
                     grid-template-columns: 1fr;
@@ -146,8 +197,9 @@
                         <a href="#" class="hero-button">Jelajahi pesawat</a>
                     </div>
                 </section>
-                    <h1>Produk Unggulan</h1>         
+
                 <section class="models">
+                    <h1>Produk Unggulan</h1>         
                     <div class="model-container">
                         <div class="model-card">
                             <img src="777.jpeg" alt="Boeing 777-300ER">
@@ -168,6 +220,27 @@
                                         <a href="#">Lihat Detail</a>
                     </div>
                 </section>
+
+                    <footer>
+                        <div class="footer-content">
+
+                            <div class="footer-info">
+                                <h2>Boeing Indonesia</h2>
+                                    <p>Menghubungkan seluruh dunia melalui inovasi</p>
+                            </div>
+
+                            <div class="footer-contact">
+                                <h3>Kontak Kami</h3>
+                                <p>Email: info@boeingindonesia.com</p>
+                                <p>Telepon : +62817105320</p>
+                                <p>Alamat : Jakarta, Indonesia</p>
+                            </div>
+                        </div>
+
+                            <div class="footer-bottom">
+                                <p>&copy; 2026 Boeing Indonesia. All Right Reserved.</p>
+                            </div>
+                    </footer>
         </header>
     </body>
 </html>
