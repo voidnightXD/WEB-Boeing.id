@@ -78,6 +78,26 @@
                 font-weight: bold;
             }
 
+            .model-card {
+                background-color: white;
+                width: 350x;
+                padding:20px;
+                border-radius: 20px;
+            }
+
+            .model-card img {
+                width: 100%;
+                border-radius: 8px;
+            }
+
+            .model-card a {
+                display: inline-block;
+                background-color: #0039A6;
+                color: aliceblue;
+                padding: 10px 20px;
+                text-decoration: none;
+                border-radius: 10px;
+            }
 
         </style>
     </head>
@@ -86,17 +106,29 @@
         <header>
             <nav>
                 <h1>Boeing Indonesia</h1>
-                <ul>
-                    <li>Beranda</li>
-                    <li>Seri pesawat</li>
-                    <li>Tentang</li>
+                    <ul>
+                        <li>Beranda</li>
+                        <li>Seri pesawat</li>
+                        <li>Tentang</li>
                 </ul>
             </nav>
                 <section class="hero">
                     <div class="hero-content"> 
                         <h1>Temukan Boeing</h1>
-                        <p>Menghubungkan seluruh dunia melalui inovasi</p>
+                            <p>Menghubungkan seluruh dunia melalui inovasi</p>
                         <a href="#" class="hero-button">Jelajahi pesawat</a>
+                    </div>
+                </section>
+                
+                <section class="models">
+                    <h1>Seri Pesawat Boeing</h1>
+                    <div class="model-container">
+                        <div class="model-card">
+                            <img src="boeing777-300er.jpeg" alt="Boeing 777-300ER">
+                                <h2>Boeing 777-300ER</h2>
+                                    <p>Pesawat berbadan lebar yang andal</p>
+                                        <a href="#">Lihat Detail</a>
+                        </div>
                     </div>
                 </section>
         </header>
