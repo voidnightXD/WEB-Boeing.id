@@ -1,11 +1,13 @@
- html {
+            html {
                 scroll-behavior: smooth;
             }
+
             body {
                 margin: 0;
                 font-family: Arial, Arial, Helvetica, sans-serif;
             }
-            
+
+            /* bagian nav index */
             nav {
                 display: flex ;
                 justify-content: space-between;
@@ -44,6 +46,7 @@
                 cursor: pointer;
             }
             
+            /* bagian hero index */
             .hero {
                 height: 550px;
                 
@@ -106,7 +109,37 @@
                 color: #0D7CB1;
                 transition: 0.3s;
             }
-        
+            
+            /* bagian hero series */
+            .series-hero {
+                background-color: #0D7CB1;
+                margin: 0;
+                overflow: hidden;
+                color: aliceblue;
+            }    
+
+            .series-hero-content {
+                padding: 10px;
+            }
+
+            .series-hero-content h1 {
+                font-size: 45px;
+                margin: 0;
+            }
+
+            .series-hero-content p {
+                font-size: 17px;
+            }
+
+            .series-hero-image img {
+                width: 100%;
+                height: 350px;
+                object-fit: cover;
+                object-position: center -5px;
+                display: block;
+            }
+
+            /* bagian card index */
             .model-card {
                 transition: 0.3s;
                 background-color: white;
@@ -154,6 +187,7 @@
                 color: #0039A6;
             }
 
+            /* bagian footer index */
             footer {
                 background-color: #0039A6;
                 color: aliceblue;
