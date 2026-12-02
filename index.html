@@ -2,231 +2,58 @@
 <html>
     <head>
         <title>Boeing Indonesia</title>
-        <style>
-            body {
-                margin: 0;
-                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-            }
-            
-            nav {
-                display: flex ;
-                justify-content: space-between;
-                align-items: center;
-                background-color: #0039A6;
-                padding: 5px 15px;
-            }
-            
-            nav ul {
-                display: flex;
-                gap: 30px;
-                list-style: none;
-            }
-            
-            nav h1 {
-                color: aliceblue;
-            }
-            
-            nav li {
-                color: aliceblue;
-                cursor: pointer;
-            }
-            
-            .hero {
-                height: 550px;
-                
-                background-image: url(boeing777x.jpg);
-                background-size: cover;
-                background-position: center;
-                background-repeat: no-repeat;
-                
-                position: relative;
-                display: flex;
-                align-items: flex-end;
-                
-                padding-left: 4%;
-                box-sizing: border-box;                
-                color: aliceblue;
-                text-align: left;
-            }
-            
-            .hero-content {
-                padding: 15px;
-                width: 450px;
-                border-top-left-radius: 5%;
-                border-top-right-radius: 5%;
-                padding-bottom: 120px;
-
-                display: flex;
-                flex-direction: column;
-                align-items: flex-start;
-                gap: 2px;
-            }
-            
-            .hero h1 {
-                font-size: 70px;
-                margin: 0;
-            }
-            
-            .hero p {
-                font-size: 15px;
-                margin: 2%;
-            }
-            
-            .hero-button {
-                font-size: 25px;
-                margin-top: 70px;
-                background-color: #0039A6;
-                color: aliceblue;
-                
-                padding: 15px 30px;
-                text-decoration: none;
-                border-radius: 10px;
-                
-                font-weight: bold;
-            }
-            
-            .model-card {
-                transition: 0.3s;
-                background-color: white;
-                width: 350x;
-                padding:20px;
-                border-radius: 20px;
-            }
-            
-            .model-card img {
-                width: 100%;
-                border-radius: 8px;
-            }
-            
-            .model-card a {
-                display: inline-block;
-                background-color: #0039A6;
-                color: aliceblue;
-                padding: 10px 20px;
-                text-decoration: none;
-                border-radius: 10px;
-            }
-            
-            .model-card:hover {
-                transform: translateY(10px);
-                box-shadow: 0 8px 20px rgba(0, 0, 0, 0.624);
-                color: #0D7CB1;
-            }
-            
-            .model-container {
-                display: grid;
-                gap: 25px;
-                grid-template-columns: repeat(3, 1fr);
-                justify-content: center;
-            }
-            
-            .models {
-                padding: 20px 1%;
-                background-color: #e7e7e7c8;
-            }
-
-            .models h1 {
-                margin-top: 0;
-                margin-bottom: 30px;
-                font-size: 30px;
-                padding: 15px;
-                color: #0039A6;
-            }
-
-            footer {
-                background-color: #0039A6;
-                color: aliceblue;
-                padding: 20px 5% 15px;
-            }
-
-            .footer-info {
-                max-width: 400px;
-            }
-
-            .footer-content {
-                display: flex;
-                justify-content: space-between;
-                align-items: flex-start;
-                gap: 20px;
-                padding-top: 25px;
-                }
-            
-            .footer-content h2 {
-                margin-bottom: 10px;
-            }
-
-            .footer-content p {
-                margin: 0;
-            }
-
-            .footer-contact h3 {
-                margin-top: 0;
-            }
-
-            .footer-bottom {
-                text-align: center;
-                margin-top: 30px;
-                border-top: 1px solid rgba(255, 255, 255, 0.3);
-                padding-top: 15px;
-                font-size: 14px;
-            }
-
-            @media (max-width: 768px) {
-                .model-container {
-                    grid-template-columns: 1fr;
-                }
-            }
-            </style>
-
+            <link rel="stylesheet" href="style.css">
     </head>
-    
+
     <body>
         <header>
             <nav>
-                <h1>Boeing Indonesia</h1>
-                <ul>
+                <div class="logo">
+                    <img src="image/boeing.png" alt="Logo Boeing">
+                        <h1>BOEING Indonesia</h1>
+                </div>
+                    <ul>
                         <li>Beranda</li>
                         <li>Seri pesawat</li>
                         <li>Tentang</li>
-                </ul>
+                    </ul>
             </nav>
                 <section class="hero">
                     <div class="hero-content"> 
                         <h1>Temukan Boeing</h1>
-                            <p>Menghubungkan seluruh dunia melalui inovasi</p>
-                        <a href="#" class="hero-button">Jelajahi pesawat</a>
+                        <p>Menghubungkan seluruh dunia melalui inovasi</p>
+                            <a href="#produk" class="hero-button">Jelajahi pesawat</a>
                     </div>
                 </section>
 
-                <section class="models">
+                <section class="models" id="produk">
                     <h1>Produk Unggulan</h1>         
                     <div class="model-container">
                         <div class="model-card">
-                            <img src="777.jpeg" alt="Boeing 777-300ER">
+                            <img src="image/777.jpeg" alt="Boeing 777-300ER">
                                 <h2>Boeing 777 Series</h2>
-                                    <p>Pesawat berbadan lebar yang andal</p>
-                                        <a href="#">Lihat Detail</a>
+                                <p>Pesawat berbadan lebar yang andal</p>
+                                    <a href="#">Lihat Detail</a>
                     </div>
                         <div class="model-card">
-                            <img src="737max.jpeg" alt="Boeing 737 Max 8">
+                            <img src="image/737max.jpeg" alt="Boeing 737 Max 8">
                                 <h2>Boeing 737 Series</h2>
-                                    <p>Pesawat lorong tunggal yang sangat lincah</p>
-                                        <a href="#">Lihat Detail</a>
+                                <p>Pesawat lorong tunggal yang sangat lincah</p>
+                                    <a href="#">Lihat Detail</a>
                     </div>
                         <div class="model-card">
-                            <img src="787.jpeg" alt="Boeing 787-9">
+                            <img src="image/787.jpeg" alt="Boeing 787-9">
                                 <h2>Boeing 787 Dreamliner Series</h2>
-                                    <p>Pesawat dengan teknologi paling mutahir</p>
-                                        <a href="#">Lihat Detail</a>
+                                <p>Pesawat dengan teknologi paling mutahir</p>
+                                    <a href="#">Lihat Detail</a>
                     </div>
                 </section>
 
                     <footer>
                         <div class="footer-content">
-
                             <div class="footer-info">
                                 <h2>Boeing Indonesia</h2>
-                                    <p>Menghubungkan seluruh dunia melalui inovasi</p>
+                                <p>Menghubungkan seluruh dunia melalui inovasi</p>
                             </div>
 
                             <div class="footer-contact">
