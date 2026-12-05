@@ -14,6 +14,12 @@
                 align-items: center;
                 background-color: #0039A6;
                 padding: 5px 15px;
+            
+            }
+
+            nav a {
+                color: aliceblue;
+                text-decoration: dashed;
             }
 
             .logo {
@@ -137,10 +143,26 @@
 
             .series-hero-image img {
                 width: 100%;
-                height: 500px;
+                height: 600px;
                 object-fit: cover;
                 display: block;
-                object-position: center 80%;
+                object-position: center 47%;
+            }
+
+            .series-hero-737-image img {
+               width: 100%;
+               height: 600px;
+               object-fit: cover;
+               display: block;
+               object-position: center 15%;
+            }
+
+            .series-hero-787-image img {
+               width: 100%;
+               height: 600px;
+               object-fit: cover;
+               display: block;
+               object-position: center 60%;
             }
 
             /* bagian card index */
@@ -184,6 +206,77 @@
             }
 
             .models h1 {
+                margin-top: 0;
+                margin-bottom: 30px;
+                font-size: 30px;
+                padding: 15px;
+                color: #0039A6;
+            }
+
+            /* bagian card series */
+               .model-card-series {
+                transition: 0.3s;
+                background-color: white;
+                padding:20px;
+                border-radius: 20px;
+            }
+            
+            .model-card-series img {
+                width: 100%;
+                height: 300px;
+                object-fit: cover;
+                border-radius: 8px;
+            }
+
+            .model-card-series img {
+                width: 100%;
+                height: 300px;
+                object-fit: cover;
+                border-radius: 8px;
+            }
+
+            .model-card-series-737o img {
+                width: 100%;
+                height: 300px;
+                object-fit: cover;
+                border-radius: 8px;
+                object-position: center 55%;
+            }
+
+             .model-card-series-737c img {
+                width: 100%;
+                height: 300px;
+                object-fit: cover;
+                border-radius: 8px;
+                object-position: center 25%;
+            }
+            
+            .model-card-series:hover {
+                transform: translateY(-10px);
+                box-shadow: 0 8px 20px rgba(0, 0, 0, 0.624);
+                color: #0D7CB1;
+            }
+
+            .models-series {
+                padding: 20px 1%;
+                background-color: #e7e7e7c8;
+            }
+            
+             .model-container-series {
+                display: grid;
+                gap: 25px;
+                grid-template-columns: repeat(3, 1fr);
+                justify-content: center;
+             }
+
+              .model-container-series-737 {
+                display: grid;
+                gap: 25px;
+                grid-template-columns: repeat(2, 1fr);
+                justify-content: center;
+             }
+
+            .models-series h1 {
                 margin-top: 0;
                 margin-bottom: 30px;
                 font-size: 30px;
